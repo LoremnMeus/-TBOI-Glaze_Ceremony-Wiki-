@@ -23583,8 +23583,8 @@
         "en": "Hew down the tree! Cut off his branches!"
       },
       "eid": {
-        "zh": "{{ArrowDown}} 全属性下降#尝试拾取时，有概率摘下一根枝条，获得折枝或其果实#{{Item:snapped-twig}}折枝随机提升一项属性",
-        "en": "{{ArrowDown}} All stats down#Attempting to pick up this item may harvest a twig instead, granting a Snapped Twig or its fruit#Each {{Item:snapped-twig}} Snapped Twig increases a random stat"
+        "zh": "{{ArrowDown}} 全属性下降#尝试拾取时，有概率改为获得折枝或树上的果实#{{Item:snapped-twig}} 随机提升一项属性",
+        "en": "{{ArrowDown}} All stats down#Attempting to pick it up may grant a Snapped Twig or a fruit from the tree instead#{{Item:snapped-twig}} Increases a random stat"
       },
       "seijaBuff": {
         "zh": "进入新楼层时，持有的枯木会重新生长在起始房间",
@@ -37978,5 +37978,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T10:25:40Z"
+  "generatedAt": "2026-12-02T10:29:54Z"
 }

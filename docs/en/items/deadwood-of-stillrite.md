@@ -7,7 +7,7 @@ internalKey: Deadwood_of_Stillrite
 status: drafted
 flavorSource: "Daniel 4:14"
 ---
-<p class="wiki-search-index" v-pre>安祭的枯木 Deadwood of Stillrite Deadwood_of_Stillrite deadwood-of-stillrite Deadwood of Stillrite 伐倒这树！砍下枝子！ Hew down the tree! Cut off his branches! 全属性下降 尝试拾取时，有概率摘下一根枝条，获得折枝或其果实 折枝随机提升一项属性 All stats down Attempting to pick up this item may harvest a twig instead, granting a Snapped Twig or its fruit Each Snapped Twig increases a random stat</p>
+<p class="wiki-search-index" v-pre>安祭的枯木 Deadwood of Stillrite Deadwood_of_Stillrite deadwood-of-stillrite Deadwood of Stillrite 伐倒这树！砍下枝子！ Hew down the tree! Cut off his branches! 全属性下降 尝试拾取时，有概率改为获得折枝或树上的果实 折枝 随机提升一项属性 All stats down Attempting to pick it up may grant a Snapped Twig or a fruit from the tree instead Snapped Twig Increases a random stat</p>
 
 <PublicEntry slug="deadwood-of-stillrite" lang="en" />
 
