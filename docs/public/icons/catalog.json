@@ -13021,7 +13021,10 @@
     "Entombed_Demon": "collectibles_Entombed_Demon.png",
     "Wishing": "collectibles_Wishing.png",
     "Bewitching_Moon": "collectibles_Bewitching_Moon.png",
-    "Golden_Compass": "collectibles_Golden_Compass.png"
+    "Golden_Compass": "collectibles_Golden_Compass.png",
+    "The_Witness": "collectibles_Witness.png",
+    "Deadwood_of_Stillrite": "collectibles_Deadwood_of_Stillrite.png",
+    "Snapped_Twig": "collectibles_Snapped_Twig.png"
   },
   "qingCollectiblesByXmlId": {
     "1": "collectibles_Darkness.png",
@@ -13177,7 +13180,10 @@
     "187": "collectibles_Entombed_Demon.png",
     "188": "collectibles_Wishing.png",
     "189": "collectibles_Bewitching_Moon.png",
-    "190": "collectibles_Golden_Compass.png"
+    "190": "collectibles_Golden_Compass.png",
+    "191": "collectibles_Witness.png",
+    "192": "collectibles_Deadwood_of_Stillrite.png",
+    "193": "collectibles_Snapped_Twig.png"
   },
   "qingTrinketsByKey": {
     "Pacification_Mark": "trinkets_Pacification_Mark.png",

@@ -1234,6 +1234,30 @@
       "enStatus": "drafted"
     },
     {
+      "slug": "the-witness",
+      "kind": "collectible",
+      "zh": "wiki/docs/items/the-witness.md",
+      "en": "wiki/docs/en/items/the-witness.md",
+      "zhStatus": "drafted",
+      "enStatus": "drafted"
+    },
+    {
+      "slug": "deadwood-of-stillrite",
+      "kind": "collectible",
+      "zh": "wiki/docs/items/deadwood-of-stillrite.md",
+      "en": "wiki/docs/en/items/deadwood-of-stillrite.md",
+      "zhStatus": "drafted",
+      "enStatus": "drafted"
+    },
+    {
+      "slug": "snapped-twig",
+      "kind": "collectible",
+      "zh": "wiki/docs/items/snapped-twig.md",
+      "en": "wiki/docs/en/items/snapped-twig.md",
+      "zhStatus": "drafted",
+      "enStatus": "drafted"
+    },
+    {
       "slug": "pacification-mark",
       "kind": "trinket",
       "zh": "wiki/docs/trinkets/pacification-mark.md",
@@ -2138,5 +2162,5 @@
       "enStatus": "featured"
     }
   ],
-  "generatedAt": "2026-11-23T12:02:04Z"
+  "generatedAt": "2026-12-02T09:46:04Z"
 }

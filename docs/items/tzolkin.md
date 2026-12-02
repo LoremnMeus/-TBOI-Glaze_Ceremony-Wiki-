@@ -6,7 +6,7 @@ kind: collectible
 internalKey: Tzolkin
 status: reviewed
 ---
-<p class="wiki-search-index" v-pre>卓尔金神历 Tzolkin Tzolkin tzolkin Tzolkin 祈祷神历的宿命 Replay the divine calendar 使用后选择1件持有道具，换取接近其品质的三选一 原道具与新获得道具均成为临时道具 受伤时抵挡伤害，并失去神历与临时道具 之后重新获得神历时，恢复此前的临时道具 Choose 1 held item and trade it for a 3-choice near its quality The original and chosen items both become temporary Taking damage blocks the hit and loses Tzolkin and temporary items Reclaiming Tzolkin restores those temporary items</p>
+<p class="wiki-search-index" v-pre>卓尔金神历 Tzolkin Tzolkin tzolkin Tzolkin 祈祷神历的宿命 Replay the divine calendar 使用后选择一件持有的道具，并从三个同品质道具中选择一件，两者均转为临时道具 抵挡一次伤害，随后失去神历和所有临时道具 失去神历后，新生成的道具将与神历轮换，重新拾取神历即可取回临时道具 On use, choose a held item, then choose one of three same-quality items; both become temporary Blocks one hit, then loses Tzolkin and all temporary items After loss, new items cycle with Tzolkin; pick it up again to reclaim the temporary items</p>
 
 <PublicEntry slug="tzolkin" lang="zh" />
 
@@ -16,15 +16,15 @@ status: reviewed
 
 ## 效果
 
-把一件持有道具交给神历，换一组同样暂时的三选一；受伤时神历替角色挡下一击，并带走这些临时道具，直到再次找到它。
+使用后选择一件持有的道具，并从三个同品质道具中选择一件，两者均转为临时道具。抵挡一次伤害后失去神历和所有临时道具；失去后新生成的道具将与神历轮换，重新拾取即可取回临时道具。
 
 使用后的完整流程：
 
 1. 从当前持有的被动 / 跟班道具中选 1 件
 2. 该道具转为临时状态
 3. 以其品质为基准生成三选一
-4. 拾取其中一个
-5. 新获得的道具同样属于本轮临时组合。
+4. 接触其中一个虚影结算
+5. 新获得的道具同样属于本轮临时组合
 
 ## 品质
 
@@ -32,12 +32,16 @@ status: reviewed
 
 ## 失去与恢复
 
-受伤时会失去卓尔金神历并抵挡该次伤害；与之关联的临时道具一并离开。之后再次获得卓尔金神历时，会恢复此前失去的临时道具。
+受伤时会失去卓尔金神历并抵挡该次伤害；与之关联的临时道具一并离开。
+
+此后，新生成的普通道具底座会额外追加神历作为轮换选项，保留原有道具及其他轮换。拾取神历后恢复此前临时道具，并停止向后续新底座追加；已经生成的旧底座保持原样。
+
+通过重置、献祭、替换等其他方式失去神历时，临时道具同样消失，但不会开启上述轮换回收。
 
 ## 注意
 
-- 临时底座有独立外观提示，与普通底座不同。
-- 失去神历后，下一次从道具池抽出的道具会被强制为卓尔金神历。
+- 三选一以虚影形式出现，有独立血红外观，不参与普通底座机制。
+- 同房间可并存多组尚未结算的三选一；离开房间后返回原房会按记录恢复虚影。
 
 ## 轶事
 

@@ -662,6 +662,18 @@
           {
             "text": "黄金罗盘",
             "link": "/items/golden-compass"
+          },
+          {
+            "text": "见证者",
+            "link": "/items/the-witness"
+          },
+          {
+            "text": "安祭的枯木",
+            "link": "/items/deadwood-of-stillrite"
+          },
+          {
+            "text": "折枝",
+            "link": "/items/snapped-twig"
           }
         ]
       }
@@ -1869,6 +1881,18 @@
           {
             "text": "Golden Compass",
             "link": "/en/items/golden-compass"
+          },
+          {
+            "text": "The Witness",
+            "link": "/en/items/the-witness"
+          },
+          {
+            "text": "Deadwood of Stillrite",
+            "link": "/en/items/deadwood-of-stillrite"
+          },
+          {
+            "text": "Snapped Twig",
+            "link": "/en/items/snapped-twig"
           }
         ]
       }

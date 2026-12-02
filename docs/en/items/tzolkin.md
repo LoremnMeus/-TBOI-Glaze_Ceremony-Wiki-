@@ -6,7 +6,7 @@ kind: collectible
 internalKey: Tzolkin
 status: reviewed
 ---
-<p class="wiki-search-index" v-pre>卓尔金神历 Tzolkin Tzolkin tzolkin Tzolkin 祈祷神历的宿命 Replay the divine calendar 使用后选择1件持有道具，换取接近其品质的三选一 原道具与新获得道具均成为临时道具 受伤时抵挡伤害，并失去神历与临时道具 之后重新获得神历时，恢复此前的临时道具 Choose 1 held item and trade it for a 3-choice near its quality The original and chosen items both become temporary Taking damage blocks the hit and loses Tzolkin and temporary items Reclaiming Tzolkin restores those temporary items</p>
+<p class="wiki-search-index" v-pre>卓尔金神历 Tzolkin Tzolkin tzolkin Tzolkin 祈祷神历的宿命 Replay the divine calendar 使用后选择一件持有的道具，并从三个同品质道具中选择一件，两者均转为临时道具 抵挡一次伤害，随后失去神历和所有临时道具 失去神历后，新生成的道具将与神历轮换，重新拾取神历即可取回临时道具 On use, choose a held item, then choose one of three same-quality items; both become temporary Blocks one hit, then loses Tzolkin and all temporary items After loss, new items cycle with Tzolkin; pick it up again to reclaim the temporary items</p>
 
 <PublicEntry slug="tzolkin" lang="en" />
 
@@ -16,14 +16,14 @@ status: reviewed
 
 ## Effects
 
-Give Tzolkin one held item in exchange for an equally temporary 3-choice. When hit, Tzolkin blocks the damage and takes those temporary items away until it is found again.
+On use, choose a held item, then choose one of three same-quality items; both become temporary. It blocks one hit, then loses Tzolkin and all temporary items. After loss, new items cycle with Tzolkin; pick it up again to reclaim the temporary items.
 
 On use:
 
 1. Choose one held passive / familiar item;
 2. That item becomes temporary;
 3. Spawn a 3-choice set based on its quality;
-4. Pick one;
+4. Touch one phantom to settle;
 5. The new item is also part of this temporary set.
 
 ## Quality
@@ -32,12 +32,16 @@ Candidates prefer the **same quality** as the chosen item. If fewer than 3 valid
 
 ## Loss and restore
 
-Taking damage loses Tzolkin and blocks that hit; linked temporary items leave with it. Obtaining Tzolkin again restores those temporary items.
+Taking damage loses Tzolkin and blocks that hit; linked temporary items leave with it.
+
+Afterward, newly generated normal item pedestals gain Tzolkin as an extra cycle option without clearing existing cycle members. Picking Tzolkin restores the temporary stash and stops further appends; pedestals already altered keep their cycle.
+
+Losing Tzolkin by reroll, sacrifice, swap, or similar also drops temporary items, but does not start this reclaim cycle.
 
 ## Notes
 
-- Temporary pedestals use a distinct look.
-- After loss, the next collectible drawn from the item pool is forced to be Tzolkin.
+- The 3-choice uses blood-red phantoms, not real pedestals, and stays outside normal pedestal systems.
+- Multiple unsettled choice groups can coexist; leaving and returning rematerializes phantoms in their original room.
 
 ## Trivia
 

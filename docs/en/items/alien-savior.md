@@ -6,7 +6,7 @@ kind: collectible
 internalKey: Alien_Savior
 status: drafted
 ---
-<p class="wiki-search-index" v-pre>天外救星 Alien Savior Alien_Savior alien-savior Alien Savior 他们听见了。 They heard you. 在未清理的战斗房中首次受到敌人伤害时发出求救信号 同房再次受伤时，抵挡伤害并召唤飞碟 飞碟吸走普通敌人、弹幕和障碍物，并用激光扫射剩余敌人 救援后需清理3个其他战斗房才能再次求救，换层时恢复 First enemy hit in an uncleared combat room sends an SOS A second hit in the same room blocks the damage and summons a UFO The UFO sucks up normal enemies, projectiles, and obstacles, then lasers the rest After rescue, clear 3 other combat rooms to call again; restores on a new floor</p>
+<p class="wiki-search-index" v-pre>天外救星 Alien Savior Alien_Savior alien-savior Alien Savior 他们听见了。 They heard you. 同一房间内第二次受到敌人伤害时，抵挡伤害并召唤飞碟 飞碟吸走玩家与敌人，并用激光扫射房间 救援后清理3个房间或进入新楼层，即可再次触发 The second enemy hit in the same room blocks damage and summons a UFO The UFO pulls in the player and enemies, then lasers the room After a rescue, clear 3 rooms or enter a new floor to trigger again</p>
 
 <PublicEntry slug="alien-savior" lang="en" />
 

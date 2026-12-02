@@ -6,7 +6,7 @@ kind: collectible
 internalKey: Day_Dreamer
 status: drafted
 ---
-<p class="wiki-search-index" v-pre>白日梦 Day Dreamer Day_Dreamer day-dreamer Day Dreamer 如果四级道具能从天上掉下来就好了 If only my wish would come true 每层开始时，在起始房间静止约5秒进入梦境 梦见一个品质4道具，梦中按 LT 可放弃当前候选并等待下一件 约60秒后醒来，获得当前候选的效果直到本层结束 离开起始房前没有入睡，本层将无法再次做梦 At floor start, stand still ~5s in the starting room to enter a dream Dream a quality 4 item; press LT to discard it and wait for the next After ~60s, wake with the current pick&#x27;s effect for the floor If you leave the start room before sleeping, no dream this floor</p>
+<p class="wiki-search-index" v-pre>白日梦 Day Dreamer Day_Dreamer day-dreamer Day Dreamer 如果四级道具能从天上掉下来就好了 If only my wish would come true 每层开始时，在起始房间静止约5秒进入梦境 梦见一个品质4道具，按 LT 放弃当前候选并等待下一件 按 RT 醒来，获得当前候选的效果直到本层结束 梦境最多持续60秒，离开起始房间后无法再次入睡 At floor start, stand still ~5s in the starting room to enter a dream Dream a quality 4 item; press LT to discard it and wait for the next Press RT to wake with the current pick&#x27;s effect for the floor Dreams last up to 60s; leaving the start room prevents sleeping again</p>
 
 <PublicEntry slug="day-dreamer" lang="zh" />
 
@@ -21,11 +21,12 @@ status: drafted
 
 梦境会先展示一个品质 **4** 的被动道具候选。当前候选稳定显示后，可以按主动道具键放弃它，并等待下一件出现；放弃后大约需要再等 **4–8** 秒才会抽出新候选。
 
-选中的道具不会立刻生效。梦境最多持续约 **60** 秒；醒来后，角色获得当前候选的效果直到本层结束。离开起始房前没有入睡，则本层不能再次做梦。
+选中的道具不会立刻生效。按丢弃键可立即醒来；若未提前结束，梦境最多持续约 **60** 秒后自动醒来。醒来时，若有当前候选则获得其效果直到本层结束；若没有候选则空手醒来。离开起始房前没有入睡，则本层不能再次做梦。
 
 ### 如何结束梦境
 
-- 默认必须等约 **60** 秒结束；**没有睡衣或毛毯时，丢弃键不能提前结束。**
+- 按丢弃键立即醒来，开始起身并结算当前候选。
+- 也可以等待约 **60** 秒自动醒来。
 - 移动或操作会打断入睡计时；开始做梦前请在起始房站定。
 
 ## 特殊联动
@@ -36,11 +37,11 @@ status: drafted
 
 ### {{Collectible:428}}
 
-大幅加快入睡速度，并允许按丢弃键提前结束普通梦境。
+大幅加快入睡速度。
 
 ### {{Collectible:535}}
 
-候选刷新等待约减半，并允许按丢弃键提前结束普通梦境。
+候选刷新等待约减半。
 
 ### {{Seija}}
 
@@ -49,7 +50,7 @@ status: drafted
 ## 注意
 
 - 普通梦境中，主动道具键用于**重抽候选**，不是射击切换。
-- 睡衣 / 毛毯提供的「提前结束」只作用于普通梦境；捕梦网梦境本身可用丢弃键结束。
+- 丢弃键结束普通梦境与捕梦网梦境均可用；睡衣 / 毛毯不再额外授予提前结束权限。
 
 ## 轶事
 

@@ -1,26 +1,26 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-25T08:59:57.995Z",
+  "generatedAt": "2026-12-02T10:26:33.972Z",
   "source": "git-body-history-new-only",
   "limit": 2,
   "scannedCommits": 30,
-  "candidateCount": 10,
+  "candidateCount": 8,
   "updates": [
     {
       "kind": "collectible",
-      "slug": "golden-compass",
+      "slug": "deadwood-of-stillrite",
       "changeType": "new",
-      "createdAt": "2026-11-23",
-      "updatedAt": "2026-11-23",
-      "date": "2026-11-23"
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "date": "2026-12-02"
     },
     {
       "kind": "collectible",
-      "slug": "bewitching-moon",
+      "slug": "snapped-twig",
       "changeType": "new",
-      "createdAt": "2026-11-18",
-      "updatedAt": "2026-11-18",
-      "date": "2026-11-18"
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "date": "2026-12-02"
     }
   ]
 }
