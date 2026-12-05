@@ -499,6 +499,24 @@
         }
       }
     ],
+    "Marriano::Hush": [
+      {
+        "slug": "deadwood-of-stillrite",
+        "kind": "collectible",
+        "names": {
+          "zh": "安祭的枯木",
+          "en": "Deadwood of Stillrite"
+        }
+      },
+      {
+        "slug": "snapped-twig",
+        "kind": "collectible",
+        "names": {
+          "zh": "折枝",
+          "en": "Snapped Twig"
+        }
+      }
+    ],
     "Zeis::Isaac": [
       {
         "slug": "book-of-vision",
@@ -2288,6 +2306,16 @@
         "names": {
           "zh": "天外救星",
           "en": "Alien Savior"
+        }
+      }
+    ],
+    "Lu_B::Beast": [
+      {
+        "slug": "the-witness",
+        "kind": "collectible",
+        "names": {
+          "zh": "见证者",
+          "en": "The Witness"
         }
       }
     ],
@@ -4783,7 +4811,7 @@
       "slug": "alchemy-pot",
       "kind": "collectible",
       "internalKey": "Alchemy_Pot",
-      "remasterStatus": "unchanged",
+      "remasterStatus": "presentation",
       "xmlId": 25,
       "xmlName": "Alchemy Pot",
       "itemType": "active",
@@ -10720,7 +10748,7 @@
       "slug": "reversal-film",
       "kind": "collectible",
       "internalKey": "Reversal_Film",
-      "remasterStatus": "",
+      "remasterStatus": "unchanged",
       "xmlId": 78,
       "xmlName": "Reversal Film",
       "itemType": "passive",
@@ -23412,7 +23440,7 @@
       "slug": "the-witness",
       "kind": "collectible",
       "internalKey": "The_Witness",
-      "remasterStatus": "",
+      "remasterStatus": "new",
       "xmlId": 191,
       "xmlName": "The Witness",
       "itemType": "familiar",
@@ -23429,7 +23457,17 @@
           "removeOn": 0.1
         }
       ],
-      "unlock": null,
+      "unlock": {
+        "type": "character_mark",
+        "source": "unlock_board",
+        "zone": "Lu_B::Beast",
+        "characterKey": "Lu_B",
+        "conditionKey": "Beast",
+        "text": {
+          "zh": "使用里露击败祸兽",
+          "en": "Defeat The Beast as 里露"
+        }
+      },
       "characterBase": null,
       "pocketItemBase": null,
       "cardCounterparts": [],
@@ -23520,7 +23558,7 @@
       "slug": "deadwood-of-stillrite",
       "kind": "collectible",
       "internalKey": "Deadwood_of_Stillrite",
-      "remasterStatus": "",
+      "remasterStatus": "new",
       "xmlId": 192,
       "xmlName": "Deadwood of Stillrite",
       "itemType": "passive",
@@ -23542,7 +23580,27 @@
           "removeOn": 0.1
         }
       ],
-      "unlock": null,
+      "unlock": {
+        "type": "character_mark",
+        "source": "unlock_board",
+        "zone": "Marriano::Hush",
+        "characterKey": "Marriano",
+        "conditionKey": "Hush",
+        "text": {
+          "zh": "使用玛丽亚诺击败死寂",
+          "en": "Defeat Hush as Operation Guide: Marriano"
+        },
+        "siblings": [
+          {
+            "slug": "snapped-twig",
+            "kind": "collectible",
+            "names": {
+              "zh": "折枝",
+              "en": "Snapped Twig"
+            }
+          }
+        ]
+      },
       "characterBase": null,
       "pocketItemBase": null,
       "cardCounterparts": [],
@@ -23633,7 +23691,7 @@
       "slug": "snapped-twig",
       "kind": "collectible",
       "internalKey": "Snapped_Twig",
-      "remasterStatus": "",
+      "remasterStatus": "new",
       "xmlId": 193,
       "xmlName": "Snapped Twig",
       "itemType": "passive",
@@ -23642,7 +23700,27 @@
         "summonable"
       ],
       "pools": [],
-      "unlock": null,
+      "unlock": {
+        "type": "character_mark",
+        "source": "unlock_board",
+        "zone": "Marriano::Hush",
+        "characterKey": "Marriano",
+        "conditionKey": "Hush",
+        "text": {
+          "zh": "使用玛丽亚诺击败死寂",
+          "en": "Defeat Hush as Operation Guide: Marriano"
+        },
+        "siblings": [
+          {
+            "slug": "deadwood-of-stillrite",
+            "kind": "collectible",
+            "names": {
+              "zh": "安祭的枯木",
+              "en": "Deadwood of Stillrite"
+            }
+          }
+        ]
+      },
       "characterBase": null,
       "pocketItemBase": null,
       "cardCounterparts": [],
@@ -37978,5 +38056,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T10:29:54Z"
+  "generatedAt": "2026-12-05T17:43:43Z"
 }

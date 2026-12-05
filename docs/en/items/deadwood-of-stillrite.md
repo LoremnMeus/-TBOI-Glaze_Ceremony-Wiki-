@@ -24,7 +24,7 @@ Each successful harvest removes a random twig with no remaining branches growing
 - Bare twig: {{Item:snapped-twig}}.
 - Fruit-bearing twig: the fruit item growing on it.
 
-A failed harvest picks up the Deadwood itself, forfeiting all remaining twigs and fruit. If every twig is successfully harvested, only the roots remain.
+A failed harvest picks up the Deadwood itself, forfeiting all remaining twigs and fruit. Once all twigs have been harvested, the Deadwood remains on its pedestal and can be picked up directly. Only the roots remain after the Deadwood is picked up.
 
 ## Fruit
 
