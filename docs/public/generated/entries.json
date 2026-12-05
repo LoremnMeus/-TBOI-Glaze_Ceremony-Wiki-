@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "version": "alpha-0.1.3a",
+  "version": "alpha-0.1.3b",
   "factsSchemaVersion": 1,
   "unlockRewards": {
     "wq::MegaSatan": [
@@ -38056,5 +38056,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-05T17:43:43Z"
+  "generatedAt": "2026-12-05T17:55:01Z"
 }

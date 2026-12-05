@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "alpha-0.1.3a",
+  "projectVersion": "alpha-0.1.3b",
   "storyMaxChapter": "prologue",
   "excludeFromPublicBuild": [
     "bosses/bum-emperor.md",
@@ -25,5 +25,5 @@
     "markup.md",
     "standards/boss-golden-page.md"
   ],
-  "generatedAt": "2026-11-25T08:57:37Z"
+  "generatedAt": "2026-12-05T17:55:02Z"
 }
