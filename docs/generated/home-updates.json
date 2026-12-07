@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T17:57:26.354Z",
+  "generatedAt": "2026-12-07T19:26:52.838Z",
   "source": "git-body-history-new-only",
   "limit": 2,
   "scannedCommits": 30,
@@ -8,15 +8,15 @@
   "updates": [
     {
       "kind": "collectible",
-      "slug": "deadwood-of-stillrite",
+      "slug": "minimal-mushroom",
       "changeType": "new",
-      "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
-      "date": "2026-12-02"
+      "createdAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "date": "2026-12-08"
     },
     {
       "kind": "collectible",
-      "slug": "snapped-twig",
+      "slug": "deadwood-of-stillrite",
       "changeType": "new",
       "createdAt": "2026-12-02",
       "updatedAt": "2026-12-02",

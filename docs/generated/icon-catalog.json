@@ -13024,7 +13024,8 @@
     "Golden_Compass": "collectibles_Golden_Compass.png",
     "The_Witness": "collectibles_Witness.png",
     "Deadwood_of_Stillrite": "collectibles_Deadwood_of_Stillrite.png",
-    "Snapped_Twig": "collectibles_Snapped_Twig.png"
+    "Snapped_Twig": "collectibles_Snapped_Twig.png",
+    "Minimal_Mushroom": "collectibles_Minimal_mush.png"
   },
   "qingCollectiblesByXmlId": {
     "1": "collectibles_Darkness.png",
@@ -13183,7 +13184,8 @@
     "190": "collectibles_Golden_Compass.png",
     "191": "collectibles_Witness.png",
     "192": "collectibles_Deadwood_of_Stillrite.png",
-    "193": "collectibles_Snapped_Twig.png"
+    "193": "collectibles_Snapped_Twig.png",
+    "194": "collectibles_Minimal_mush.png"
   },
   "qingTrinketsByKey": {
     "Pacification_Mark": "trinkets_Pacification_Mark.png",

@@ -674,6 +674,10 @@
           {
             "text": "折枝",
             "link": "/items/snapped-twig"
+          },
+          {
+            "text": "超小蘑菇",
+            "link": "/items/minimal-mushroom"
           }
         ]
       }
@@ -1893,6 +1897,10 @@
           {
             "text": "Snapped Twig",
             "link": "/en/items/snapped-twig"
+          },
+          {
+            "text": "Minimal Mushroom",
+            "link": "/en/items/minimal-mushroom"
           }
         ]
       }
