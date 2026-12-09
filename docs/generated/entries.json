@@ -683,16 +683,6 @@
         }
       }
     ],
-    "Marriano::BossRush": [
-      {
-        "slug": "colorblindness",
-        "kind": "collectible",
-        "names": {
-          "zh": "傲慢或是偏见",
-          "en": "Pride or Prejudice"
-        }
-      }
-    ],
     "Autio::Satan": [
       {
         "slug": "dragon-tooth",
@@ -2078,6 +2068,16 @@
         "names": {
           "zh": "塔罗牌残片？",
           "en": "Torn Moon？"
+        }
+      }
+    ],
+    "SpecialUnlock::Pointing": [
+      {
+        "slug": "colorblindness",
+        "kind": "collectible",
+        "names": {
+          "zh": "傲慢或是偏见",
+          "en": "Pride or Prejudice"
         }
       }
     ],
@@ -5667,14 +5667,14 @@
         }
       ],
       "unlock": {
-        "type": "character_mark",
+        "type": "event",
         "source": "unlock_board",
-        "zone": "Marriano::BossRush",
-        "characterKey": "Marriano",
-        "conditionKey": "BossRush",
+        "zone": "SpecialUnlock::Pointing",
+        "characterKey": null,
+        "conditionKey": "Pointing",
         "text": {
-          "zh": "使用玛丽亚诺完成Boss Rush",
-          "en": "Complete Boss Rush as Operation Guide: Marriano"
+          "zh": "挑战：指指点点",
+          "en": "Pointing"
         }
       },
       "characterBase": null,
@@ -8084,7 +8084,7 @@
         "characterKey": null,
         "conditionKey": "DefeatZennith",
         "text": {
-          "zh": "击败zennith",
+          "zh": "完成风暴支线",
           "en": "Defeat Zennith"
         }
       },
@@ -35802,7 +35802,16 @@
       "startingCard": null,
       "startingPill": null,
       "requiredAchievements": [],
-      "rewards": [],
+      "rewards": [
+        {
+          "slug": "colorblindness",
+          "kind": "collectible",
+          "names": {
+            "zh": "傲慢或是偏见",
+            "en": "Pride or Prejudice"
+          }
+        }
+      ],
       "roomFilter": [],
       "pickupVariant": null,
       "pickupSubType": null,
@@ -38363,5 +38372,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T11:13:41Z"
+  "generatedAt": "2026-12-09T18:04:25Z"
 }
