@@ -678,6 +678,10 @@
           {
             "text": "超小蘑菇",
             "link": "/items/minimal-mushroom"
+          },
+          {
+            "text": "逃逸进程",
+            "link": "/items/escaped-process"
           }
         ]
       }
@@ -1901,6 +1905,10 @@
           {
             "text": "Minimal Mushroom",
             "link": "/en/items/minimal-mushroom"
+          },
+          {
+            "text": "Escaped Process",
+            "link": "/en/items/escaped-process"
           }
         ]
       }

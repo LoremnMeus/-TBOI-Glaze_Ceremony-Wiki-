@@ -54,6 +54,10 @@ Atoms appear in single-, triple-, and five-electron configurations. Depending on
 
 The extra activation does not advance the microscopic tier.
 
+### {{Collectible:584}}
+
+Each wisp adds one microscopic unit of the current tier to rooms.
+
 ## Trivia
 
 - The flavor text is taken from the preface to Robert Hooke's *Micrographia* (1665), where he writes that with microscopes nothing is so small as to escape inquiry, and a new visible world is opened to understanding.

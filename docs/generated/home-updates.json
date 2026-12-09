@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T19:26:52.838Z",
+  "generatedAt": "2026-12-09T11:15:49.013Z",
   "source": "git-body-history-new-only",
   "limit": 2,
   "scannedCommits": 30,
-  "candidateCount": 7,
+  "candidateCount": 8,
   "updates": [
     {
       "kind": "collectible",
