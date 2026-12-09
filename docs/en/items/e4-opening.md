@@ -6,7 +6,7 @@ kind: collectible
 internalKey: E4_Opening
 status: drafted
 ---
-<p class="wiki-search-index" v-pre>E4开局 E4 Opening E4_Opening e4-opening E4 Opening 白方先行 White moves first 巨大白兵 友方白棋 giant white pawn friendly white pieces</p>
+<p class="wiki-search-index" v-pre>E4开局 E4 Opening E4_Opening e4-opening E4 Opening 白方先行 White moves first 每层在靠近地图中心的房间生成一枚巨大白兵 击碎后释放8枚友方白棋 白棋跟随玩家作战，直至被摧毁 A giant white pawn appears near the center of each floor&#x27;s map Shattering it releases 8 friendly white pieces The pieces follow Isaac and fight until destroyed</p>
 
 <PublicEntry slug="e4-opening" lang="en" />
 

@@ -1274,6 +1274,14 @@
       "enStatus": "reviewed"
     },
     {
+      "slug": "e4-opening",
+      "kind": "collectible",
+      "zh": "wiki/docs/items/e4-opening.md",
+      "en": "wiki/docs/en/items/e4-opening.md",
+      "zhStatus": "drafted",
+      "enStatus": "drafted"
+    },
+    {
       "slug": "pacification-mark",
       "kind": "trinket",
       "zh": "wiki/docs/trinkets/pacification-mark.md",
@@ -2178,5 +2186,5 @@
       "enStatus": "featured"
     }
   ],
-  "generatedAt": "2026-12-09T11:13:42Z"
+  "generatedAt": "2026-12-09T18:05:29Z"
 }

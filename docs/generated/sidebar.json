@@ -682,6 +682,10 @@
           {
             "text": "逃逸进程",
             "link": "/items/escaped-process"
+          },
+          {
+            "text": "E4开局",
+            "link": "/items/e4-opening"
           }
         ]
       }
@@ -1909,6 +1913,10 @@
           {
             "text": "Escaped Process",
             "link": "/en/items/escaped-process"
+          },
+          {
+            "text": "E4 Opening",
+            "link": "/en/items/e4-opening"
           }
         ]
       }

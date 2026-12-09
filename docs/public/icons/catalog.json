@@ -13026,7 +13026,8 @@
     "Deadwood_of_Stillrite": "collectibles_Deadwood_of_Stillrite.png",
     "Snapped_Twig": "collectibles_Snapped_Twig.png",
     "Minimal_Mushroom": "collectibles_Minimal_mush.png",
-    "Escaped_Process": "collectibles_Escaped_Process.png"
+    "Escaped_Process": "collectibles_Escaped_Process.png",
+    "E4_Opening": "collectibles_E4_Opening.png"
   },
   "qingCollectiblesByXmlId": {
     "1": "collectibles_Darkness.png",
@@ -13187,7 +13188,8 @@
     "192": "collectibles_Deadwood_of_Stillrite.png",
     "193": "collectibles_Snapped_Twig.png",
     "194": "collectibles_Minimal_mush.png",
-    "195": "collectibles_Escaped_Process.png"
+    "195": "collectibles_Escaped_Process.png",
+    "196": "collectibles_E4_Opening.png"
   },
   "qingTrinketsByKey": {
     "Pacification_Mark": "trinkets_Pacification_Mark.png",

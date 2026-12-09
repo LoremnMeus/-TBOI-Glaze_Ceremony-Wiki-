@@ -1,11 +1,19 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T18:04:33.350Z",
+  "generatedAt": "2026-12-09T18:05:37.581Z",
   "source": "git-body-history-new-only",
   "limit": 2,
   "scannedCommits": 30,
-  "candidateCount": 7,
+  "candidateCount": 8,
   "updates": [
+    {
+      "kind": "collectible",
+      "slug": "e4-opening",
+      "changeType": "new",
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "date": "2026-12-10"
+    },
     {
       "kind": "collectible",
       "slug": "minimal-mushroom",
@@ -13,14 +21,6 @@
       "createdAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "date": "2026-12-08"
-    },
-    {
-      "kind": "collectible",
-      "slug": "deadwood-of-stillrite",
-      "changeType": "new",
-      "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
-      "date": "2026-12-02"
     }
   ]
 }
