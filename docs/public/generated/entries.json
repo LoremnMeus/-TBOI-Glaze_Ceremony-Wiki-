@@ -21695,7 +21695,7 @@
       "xmlId": 178,
       "xmlName": "Isolation",
       "itemType": "passive",
-      "quality": 2,
+      "quality": 1,
       "tags": [
         "offensive"
       ],
@@ -38500,5 +38500,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T18:10:50Z"
+  "generatedAt": "2026-12-09T18:22:47Z"
 }
