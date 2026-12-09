@@ -21963,7 +21963,7 @@
       "xmlId": 180,
       "xmlName": "Ketu",
       "itemType": "passive",
-      "quality": 3,
+      "quality": 4,
       "tags": [
         "summonable",
         "offensive"
@@ -22397,7 +22397,7 @@
       "xmlId": 183,
       "xmlName": "Alien Savior",
       "itemType": "passive",
-      "quality": 3,
+      "quality": 2,
       "tags": [
         "summonable",
         "offensive"
@@ -22539,7 +22539,7 @@
       "xmlId": 184,
       "xmlName": "Strawberry Cake Pie",
       "itemType": "passive",
-      "quality": 3,
+      "quality": 2,
       "tags": [
         "offensive",
         "summonable"
@@ -24134,7 +24134,8 @@
       "itemType": "passive",
       "quality": 2,
       "tags": [
-        "summonable"
+        "summonable",
+        "nogreed"
       ],
       "pools": [
         {
@@ -38499,5 +38500,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T18:05:29Z"
+  "generatedAt": "2026-12-09T18:10:50Z"
 }
